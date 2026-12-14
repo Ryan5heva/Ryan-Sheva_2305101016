@@ -3,10 +3,8 @@
 ## Identitas Mahasiswa
 - Nama: Ryan Sheva Danarindra
 - NIM: 2305101016
-- Kelas: [Kelas]
-- Program Studi: [Program Studi]
-- Mata Kuliah: Mobile Programming
-- Tahun Akademik: [Tahun Akademik]
+- Kelas: 7B
+
 
 ## Deskripsi
 Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum Mobile Programming selama satu semester.
